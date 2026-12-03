@@ -1,0 +1,7 @@
+{
+  "name": "veksimus-code",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/pregled.mjs"
+  }
+}
